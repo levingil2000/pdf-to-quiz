@@ -1,0 +1,27 @@
+{
+    "id": "FE37FB63",
+    "path": "~/Basic R/pdf-to-quiz/app.r",
+    "project_path": "app.r",
+    "type": "r_source",
+    "hash": "1221291994",
+    "contents": "",
+    "dirty": false,
+    "created": 1756804807799.0,
+    "source_on_save": false,
+    "relative_order": 1,
+    "properties": {
+        "tempName": "Untitled1",
+        "source_window_id": "",
+        "Source": "Source",
+        "cursorPosition": "4,17",
+        "scrollLine": "0"
+    },
+    "folds": "",
+    "lastKnownWriteTime": 1756813167,
+    "encoding": "UTF-8",
+    "collab_server": "",
+    "source_window": "",
+    "last_content_update": 1756813167084,
+    "read_only": false,
+    "read_only_alternatives": []
+}

@@ -1,0 +1,21 @@
+library(reticulate)
+
+# Simple check
+check_markitup <- function() {
+  tryCatch({
+    py_run_string("import markitup")
+    return(TRUE)
+  }, error = function(e) {
+    return(FALSE)
+  })
+}
+
+# Use it
+if(check_markitup()) {
+  cat("✓ markitup is available")
+} else {
+  cat("✗ markitup is not available")
+}
+
+reticulate::py_install("markitup")
+setAPI("AIzaSyAWpa0DZEQv9dhYIISXftd05qSnDv4YLbc")
